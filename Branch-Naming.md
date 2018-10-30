@@ -3,7 +3,7 @@ Each Service shall have their own branches and follow the given layout.
 Any placeholder that may vary is marked _italic_, surrounded by curly brackets {} and will be explained later on this page.
 
 **The name of an branch should look like this:**
-`api/_{name}_/_v{semver.MAJOR}_`
+> api/_{name}_/_v{semver.MAJOR}_
 
 
 ***
