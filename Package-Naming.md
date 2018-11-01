@@ -4,8 +4,8 @@ Like we did with the Branches, we also define some rules for the naming of the [
 The rules are quite simple, though. We don't want to unecessary limit you, it's just some basic instructions to ensure a level of consistency across the interfaces, which keeps it easy for developers to work with them.
 This leads to better recognition and makes it somewhat routinised over time for developers.
 
-Now, let's go for it!
-Our Example Interface is the Spawn Service again - it handles Spawns and is at Version 1.x.x!
+Our Example Interface is the Spawn Service again - it handles Spawns and is at Version 1.x.x! Now, let's go for it!
+
 All herein used Placeholders will be explained alter on this page! Placeholders are values written _italic_ and surrounded by {curly brackets}.
 
 **The package name of an standard interface should _start_ like this:**
