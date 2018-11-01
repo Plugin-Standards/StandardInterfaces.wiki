@@ -57,7 +57,7 @@ It won't cover every single possible use case of course, but instead a _sane 95%
 * Configuration Management (Config files, Configs in databases for Webconfiguration for example, and so on)
 * Inventory Menus (Maybe for custom Inventories bound to commands... or as a Developer Library)
 * Internationalization (Message files, translations and co. in one place)
-* And many more things - not only the "Essentials-functions"!
+* And many more things that may grow far beyond the complexity of the listed examples!
 
 > **Note:** Because of Vault and its wide usage, we _intentionally_ didn't list **traditional Economy**, 
 > **Permission** and **Chat Management** in the list above (for now).
