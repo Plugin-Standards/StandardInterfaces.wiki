@@ -53,6 +53,9 @@ It won't cover every single possible use case of course, but instead a _sane 95%
 * Logging & Restores
 * Kits
 * Plugin Management & Informations and Updates (something like PluginManager, PlugMan or Spiget)
+* Database Connection Pooling & Provisioning (Central management of database connectivity)
+* Configuration Management (Config files, Configs in databases for Webconfiguration for example, and so on)
+* Inventory Menus (Maybe for custom Inventories bound to commands... or as a Developer Library)
 * And many more things - not only the "Essentials-functions"!
 
 > **Note:** Because of Vault and its wide usage, we _intentionally_ didn't list **traditional Economy**, 
