@@ -1,5 +1,5 @@
 # Package Naming
-Like we did with the Branches, we also defined some rules for the naming of [Java Packages](https://docs.oracle.com/javase/tutorial/java/concepts/package.html) of the Standard Interfaces.
+Like we did with the Branches, we also define some rules for the naming of [Java Packages](https://docs.oracle.com/javase/tutorial/java/concepts/package.html) of the Standard Interfaces.
 
 The rules are quite simple, though. We don't want to unecessary limit you, it's just some basic instructions to ensure a level of consistency across the interfaces, which keeps it easy for developers to work with them.
 This leads to better recognition and makes it somewhat routinised over time for developers.
