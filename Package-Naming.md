@@ -34,7 +34,7 @@ For example: If your interfaces' version is 7.3.9, your semver.MAJOR is 7, prefi
 ## Examples
 Following the previous examples, your packages will look like this:
 
-* **org.plugin_standards.spawn.v1.api -> Spawn Service, Version 1.x.x
+* **org.plugin_standards.spawn.v1.api** -> Spawn Service, Version 1.x.x
 * **org.plugin_standards.home.v3.api** -> Home Service, Version 3.x.x
 * **org.plugin_standards.hardware_economy.v0.api** -> Hardware Economy Service, Version 0.x.x
 
