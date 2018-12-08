@@ -31,7 +31,7 @@ Examples:
 
 For example: If your interfaces' version is 7.3.9, your semver.MAJOR is 7, prefixed with a 'v' character, which means "version". And there you have your version parameter! 
 
-## Examples
+## Basic Examples
 Following the previous examples, your packages will look like this:
 
 * **org.plugin_standards.spawn.v1.api** -> Spawn Service, Version 1.x.x
@@ -44,4 +44,37 @@ The Versions 0.x.x are for initial development, as per semver definition (See 4.
 You may (and should) use these version numbers when opening pull requests for new interfaces.
 On existing interfaces, just increment the relevant PATCH or MINOR versions as needed, before opening a pull request.
 
-### This page is a draft and NOT COMPLETE YET! More content follows soon!
+## Further Package Structure
+How you name your sub-packages after the ".api" part is mostly your decision.
+
+These are the only exceptions, we want to get handled specifically: 
+* Models should be kept in the "*.models*" sub-package
+* Events should be kept in the "*.events*" sub-package
+* Constants and Enums should be kept in the "*.constants*" sub-package
+* Exceptions should be kept in the "*.exceptions*" sub-package
+
+This helps other people to quickly find things and learn from your codebase to use it intelligently when programming.
+
+**How you name any other sub-packages you may need, is entirely up to you.**
+
+## Extended Example
+We will reuse the Spawn Service as an example again.
+
+* Service Name is *SpawnService*
+* Version is 1.0.0
+
+To show the effect of all guidelines in use, we add fictive Models, Events, etc.
+
+**If you followed all guidelines, your package structure should look like this:**
+
+* **org.plugin_standards.spawn.v1.api**
+  * **.models**
+    * *SpawnPoint.java*
+  * **.events**
+    * *WorldSpawnSetEvent.java*
+    * *GlobalSpawnSetEvent.java*
+  * **.constants**
+    * *SpawnTypes.java*
+  * **.exceptions**
+    * *WorldSpawnOutOfWorldException.java*
+
